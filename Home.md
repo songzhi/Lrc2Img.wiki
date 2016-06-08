@@ -4,3 +4,4 @@
 
 网易云音乐的 API，具体是[第三方网易云音乐Linux客户端](https://github.com/cosven/FeelUOwn)
 Pillow，requests 等模块
+字体是 造字工房尚黑常规体，可以自己更改
